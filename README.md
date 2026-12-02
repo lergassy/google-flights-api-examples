@@ -1,8 +1,10 @@
 # Google Flights API examples — price calendar, cheapest destinations, booking options
 
+> *Disclosure: links to Apify on this page are affiliate links. If you sign up through them, I earn a commission at no extra cost to you. I also build and sell the Actors listed here.*
+
 Google has had no public flights API since QPX Express shut down in 2018. These are
 three small, working Python scripts that get the data anyway, through the
-[Google Flights Scraper](https://apify.com/lergassy/google-flights-scraper) Actor on
+[Google Flights Scraper](https://apify.com/lergassy/google-flights-scraper?fpr=wmeplu) Actor on
 Apify. No browser, no proxy setup, no HTML parsing — the Actor returns flat JSON rows.
 
 Every output below is a real run, not an illustration.
@@ -81,7 +83,7 @@ durations, CO₂ emissions per itinerary, Google's own price level ("low" / "typ
 routes in one run. Filters cover cabin, stops, airlines to include or exclude, max price,
 max duration, max layover, and departure/arrival time windows.
 
-Full field list and input reference: **[apify.com/lergassy/google-flights-scraper](https://apify.com/lergassy/google-flights-scraper)**
+Full field list and input reference: **[apify.com/lergassy/google-flights-scraper](https://apify.com/lergassy/google-flights-scraper?fpr=wmeplu)**
 
 ## Notes
 
